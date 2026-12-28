@@ -19,7 +19,7 @@ Here are some ideas to get you started:
 
 ### Open Source Contributions
 
-- [`typescript-eslint/typescript-eslint#13479`](https://github.com/typescript-eslint/typescript-eslint/pull/13479) — Fixed quadratic (`O(n²)`) parsing performance on large generated / `.d.ts` files by scoping `findNextToken` calls to the enclosing AST node and using `modifier.parent` for nested namespaces in `fixExports` (fixes [#13154](https://github.com/typescript-eslint/typescript-eslint/issues/13154)).
+- [`typescript-eslint/typescript-eslint#13479`](https://github.com/typescript-eslint/typescript-eslint/pull/13479) — Implemented the fix and range tests for [#13154](https://github.com/typescript-eslint/typescript-eslint/issues/13154) (quadratic `O(n²)` parsing performance on large generated / `.d.ts` files) by scoping `findNextToken` calls to the enclosing AST node and using `modifier.parent` for nested namespaces in `fixExports`.
 
 ### Skills
 
