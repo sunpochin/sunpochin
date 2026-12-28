@@ -1,4 +1,3 @@
-
 <!--
 **sunpochin/sunpochin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
@@ -17,6 +16,11 @@ Here are some ideas to get you started:
 ## :wave: Hi, I’m @sunpochin. 
 - 🌱 I’m currently doing Vue.JS Nuxt.JS development.
 - 😎 Check out my portfolio [here](https://www.cakeresume.com/sunpochin)
+
+### Open Source Contributions
+
+- [`typescript-eslint/typescript-eslint#13479`](https://github.com/typescript-eslint/typescript-eslint/pull/13479) — Fixed quadratic (`O(n²)`) parsing performance on large generated / `.d.ts` files by scoping `findNextToken` calls to the enclosing AST node and using `modifier.parent` for nested namespaces in `fixExports` (fixes [#13154](https://github.com/typescript-eslint/typescript-eslint/issues/13154)).
+
 ### Skills
 
 <p align="left">
@@ -58,4 +62,3 @@ I have been working on **Javascript**, **Vue.js**, **React** these days.
 
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=sunpochin&layout=compact&langs_count=10&&theme=algolia)
 ](https://github.com/anuraghazra/github-readme-stats)
-
