@@ -1,64 +1,33 @@
-<!--
-**sunpochin/sunpochin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hi, I'm Patrick Sun ([@sunpochin](https://github.com/sunpochin))
 
-Here are some ideas to get you started:
+Senior Software Engineer with **15+ years** of commercial software development and long-term maintenance experience across **TypeScript, Vue, Nuxt, React**, automated testing, and CI/CD.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Background**: Early engineer (#21) at **KKBOX** (built the company's first Hudson/Jenkins CI/CD pipeline and automated testing workflow across ~13 years), and core frontend engineer for **WisdomHall** (15.66M pageviews / 257K users in 2024).
+- **Focus (2026)**: Building production web apps, serverless AI bots, deterministic evaluation pipelines, and open-source **AI Agent Harness** tooling.
+- **Links**: [Portfolio / Resume](https://www.cakeresume.com/sunpochin) · [sunpochin@gmail.com](mailto:sunpochin@gmail.com)
 
-## :wave: Hi, I’m @sunpochin. 
-- 🌱 I’m currently doing Vue.JS Nuxt.JS development.
-- 😎 Check out my portfolio [here](https://www.cakeresume.com/sunpochin)
+---
 
 ### Open Source Contributions
 
-- [`typescript-eslint/typescript-eslint#13479`](https://github.com/typescript-eslint/typescript-eslint/pull/13479) — Implemented the fix and range tests for [#13154](https://github.com/typescript-eslint/typescript-eslint/issues/13154) (quadratic `O(n²)` parsing performance on large generated / `.d.ts` files) by scoping `findNextToken` calls to the enclosing AST node and using `modifier.parent` for nested namespaces in `fixExports`.
+- [`typescript-eslint/typescript-eslint#13479`](https://github.com/typescript-eslint/typescript-eslint/pull/13479) (`MERGED`) — Implemented the fix and range tests for [#13154](https://github.com/typescript-eslint/typescript-eslint/issues/13154) (quadratic `O(n²)` parsing performance on large generated / `.d.ts` files) by scoping `findNextToken` calls to the enclosing AST node and using `modifier.parent` for nested namespaces in `fixExports`.
 
-### Skills
+---
 
-<p align="left">
-<a href="https://nuxt.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nuxtjs-colored.svg" width="36" height="36" alt="NuxtJS" /></a>
-<a href="https://vuejs.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vuejs-colored.svg" width="36" height="36" alt="VueJS" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/javascript-colored.svg" width="36" height="36" alt="JavaScript" /></a>
-<a href="https://developer.mozilla.org/en-US/docs/Glossary/HTML5" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/html5-colored.svg" width="36" height="36" alt="HTML5" /></a>
-<a href="https://www.w3.org/TR/CSS/#css" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/css3-colored.svg" width="36" height="36" alt="CSS3" /></a>
-<a href="https://getbootstrap.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/bootstrap-colored.svg" width="36" height="36" alt="Bootstrap" /></a>
-  
-<!-- <a href="https://webpack.js.org/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/webpack-colored.svg" width="36" height="36" alt="Webpack" /></a>
-<a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/vue-colored.svg" width="36" height="36" alt="NodeJS" /></a>
-<a href="https://nodejs.org/en/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/nodejs-colored.svg" width="36" height="36" alt="NodeJS" /></a>
-<a href="https://expressjs.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/express-colored.svg" width="36" height="36" alt="Express" /></a>
-<a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/mongodb-colored.svg" width="36" height="36" alt="MongoDB" /></a>
-<a href="https://firebase.google.com/" target="_blank" rel="noreferrer"><img src="https://raw.githubusercontent.com/danielcranney/readme-generator/main/public/icons/skills/firebase-colored.svg" width="36" height="36" alt="Firebase" /></a> -->
-</p>
+### Featured Projects (2026)
 
-<!-- 
-## :chart_with_upwards_trend: GitHub Stats
-<p>
-<img height="250px" align="center" src="https://github-readme-stats.vercel.app/api?username=sunpochin&&show_icons=true&title_color=ffffff&icon_color=bb2acf&text_color=daf7dc&bg_color=191919">
-</p>
+- **[ReviewLatch](https://github.com/sunpochin/reviewlatch)** (`npx reviewlatch` · npm `v0.3.0`) — Zero-dependency fail-closed PR merge gate CLI & GitHub Action for multi-model AI coding workflows. Verified with 326/326 adversarial tests and audited 500 merged PRs across 25 public repos.
+  - Companion harness repos: [antigravity-session-radar](https://github.com/sunpochin/antigravity-session-radar) · [agent-verification-skills](https://github.com/sunpochin/agent-verification-skills)
+- **[Care-translate](https://github.com/sunpochin/care-translate)** — Serverless Traditional Chinese ↔ Indonesian caregiving translation LINE Bot (TypeScript, Hono, Cloudflare Workers, D1). 900+ Vitest tests (98% coverage), 245 deterministic safety-signal checks, and a 54-case translation eval spec.
+- **[Family Health Note (Portfolio)](https://github.com/sunpochin/family-health-note-portfolio)** · [Live](https://family-health-note.vercel.app/) — Mobile-first family caregiving PWA (React 18, TypeScript, Supabase RLS, Gemini Multimodal API, Python offline evals, Playwright E2E) with 0% Fatal on 32 synthetic medicine-label eval cases.
+- **[Field of Blooms](https://github.com/sunpochin/field-of-blooms-v2)** — Voice-first elder-companion LINE + Telegram Bot (Cloudflare Workers, Gemini Live API, two-layer LLM-as-a-Judge eval, 306 Vitest tests).
 
-[![sunpochin's GitHub stats](https://github-readme-stats.vercel.app/api?username=sunpochin)]
+---
 
-[![Readme Card](https://github-readme-stats.vercel.app/api/pin/?username=sunpochin&repo=github-readme-stats)](https://github.com/anuraghazra/github-readme-stats)
+### Tech Stack
 
-<p>
-<img height="250px" align="center" src="https://github-readme-stats.vercel.app/api?username=sunpochin&&show_icons=true&title_color=ffffff&icon_color=bb2acf&text_color=daf7dc&bg_color=191919">
-</p>
-
-
-
- -->
-
-### Coding stats
-I have been working on **Javascript**, **Vue.js**, **React** these days. 
-
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=sunpochin&layout=compact&langs_count=10&&theme=algolia)
-](https://github.com/anuraghazra/github-readme-stats)
+- **Frontend & Web**: TypeScript, JavaScript, Vue 2/3, Nuxt 2/3, React 18, Tailwind CSS, Vite, PWA
+- **Testing & Quality**: Playwright (E2E), Vitest, pytest, mypy, SonarQube, LLM Evals & Safety Gates
+- **Backend & Infra**: Node.js, Bun, Hono, Cloudflare Workers & D1, Supabase (PostgreSQL RLS), Python (FastAPI / Pydantic v2), Docker
+- **CI/CD**: GitHub Actions, Hudson / Jenkins, Bitbucket Pipelines
+- **Past Systems**: C++ (MFC), C# (.NET), ROS / Gazebo / CARLA
